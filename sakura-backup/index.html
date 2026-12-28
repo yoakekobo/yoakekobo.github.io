@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sakura-backup</title>
+<meta name="description" content="家のMinecraftサーバーの控えを、暗号にして、持ち主自身のGoogleドライブに送る個人用の道具">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 0 auto; padding: 2rem 1.2rem 4rem; font: 1rem/1.8 system-ui, "Hiragino Sans", "Noto Sans JP", sans-serif; background: #fff8f1; color: #3a2030; }
+h1 { font-size: 1.5rem; line-height: 1.4; } h2 { font-size: 1.1rem; margin-top: 2rem; } a { color: #a5402a; } hr { border: 0; border-top: 1px solid #d9b9a8; margin: 3rem 0; }
+@media (prefers-color-scheme: dark) { body { background: #2a1630; color: #ffeeda; } a { color: #ffb48a; } hr { border-color: #6a4a5c; } }
+</style>
+</head>
+<body>
+<p><a href="#ja">日本語</a> / <a href="#en" lang="en">English</a></p>
+
+<main id="ja">
+<h1>sakura-backup</h1>
+<p>家で動かしているMinecraftサーバーの控え(バックアップ)を、暗号にして、持ち主自身のGoogleドライブに毎日送る道具です。サーバーがこわれても、世界を元に戻せるようにするために作りました。</p>
+<p>使うのは、サーバーの持ち主ひとりだけです。ほかの人に配ったり、登録を受け付けたりはしていません。</p>
+<h2>すること</h2>
+<ol>
+<li>サーバーの世界、設定、自作の部品の控えを取ります。</li>
+<li>控えを、サーバーの中で暗号にします。開ける鍵は持ち主が別に持ち、サーバーにもGoogleドライブにも置きません。</li>
+<li>暗号にした控えを、持ち主のGoogleドライブに送り、正しく届いたかを照らし合わせます。</li>
+<li>古い控えを片づけます。毎日の分は30個、週の分は12個、月の分は12個を残します。</li>
+</ol>
+<h2>Googleの許可を使う理由</h2>
+<p>使う許可は <code>https://www.googleapis.com/auth/drive.file</code> の1つだけです。この道具が作ったファイルを、送る、確かめる、片づけるために使います。ドライブにあるほかのファイルは、見ることも変えることもできません。</p>
+<h2>プライバシー</h2>
+<p><a href="/sakura-backup/privacy/">sakura-backup プライバシーポリシー</a></p>
+<p><a href="/">トップへ</a></p>
+<p>Minecraftの公式の製品ではありません。MojangやMicrosoftとは関係がありません。</p>
+</main>
+
+<hr>
+
+<main id="en" lang="en">
+<h1>sakura-backup</h1>
+<p>sakura-backup encrypts the backups of a Minecraft server that runs at home and sends them to the owner's own Google Drive every day, so that the world can be restored if the server breaks.</p>
+<p>Only the owner of the server uses it. It is not distributed, and nobody else can sign up.</p>
+<h2>What it does</h2>
+<ol>
+<li>Takes a backup of the server's world, settings and self-made parts.</li>
+<li>Encrypts the backup on the server. The owner keeps the key that opens it elsewhere; it is stored neither on the server nor in Google Drive.</li>
+<li>Uploads the encrypted backup to the owner's Google Drive and checks that it arrived intact.</li>
+<li>Removes old backups, keeping 30 daily, 12 weekly and 12 monthly ones.</li>
+</ol>
+<h2>Why it asks for Google access</h2>
+<p>It requests one permission only: <code>https://www.googleapis.com/auth/drive.file</code>. It is used to upload, check and remove the files that this tool created. The tool cannot see or change any other file in the Drive.</p>
+<h2>Privacy</h2>
+<p><a href="/sakura-backup/privacy/#en">sakura-backup Privacy Policy</a></p>
+<p><a href="/#en">Home</a></p>
+<p>Not an official Minecraft product. Not associated with Mojang or Microsoft.</p>
+</main>
+</body>
+</html>
