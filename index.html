@@ -2,41 +2,44 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>yoakekobo</title>
-<meta name="description" content="yoakekobo のゲームと道具">
-<style>
-:root { color-scheme: light dark; }
-body { max-width: 42rem; margin: 0 auto; padding: 2rem 1.2rem 4rem; font: 1rem/1.8 system-ui, "Hiragino Sans", "Noto Sans JP", sans-serif; background: #fff8f1; color: #3a2030; }
-code { overflow-wrap: anywhere; } h1 { font-size: 1.5rem; line-height: 1.4; } h2 { font-size: 1.1rem; margin-top: 2rem; } a { color: #a5402a; } hr { border: 0; border-top: 1px solid #d9b9a8; margin: 3rem 0; }
-@media (prefers-color-scheme: dark) { body { background: #2a1630; color: #ffeeda; } a { color: #ffb48a; } hr { border-color: #6a4a5c; } }
-</style>
+<title>夜明け工房</title>
+<meta name="description" content="ゲームと、ゲームのための道具を作る、小さな個人の工房。夜明け、サビガミ、ほしわりを紹介します。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17162f">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="canonical" href="https://yoakekobo.github.io/"><link rel="alternate" hreflang="ja" href="https://yoakekobo.github.io/"><link rel="alternate" hreflang="en" href="https://yoakekobo.github.io/en/"><link rel="alternate" hreflang="x-default" href="https://yoakekobo.github.io/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="夜明け工房"><meta property="og:title" content="夜明け工房"><meta property="og:description" content="ゲームと、ゲームのための道具を作る、小さな個人の工房。夜明け、サビガミ、ほしわりを紹介します。"><meta property="og:url" content="https://yoakekobo.github.io/"><meta property="og:image" content="https://yoakekobo.github.io/img/card-ja.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="img/tomori.webp">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="look.css">
 </head>
 <body>
-<p><a href="#ja">日本語</a> / <a href="#en" lang="en">English</a></p>
+<a class="skip" href="#works">作品</a>
 
-<main id="ja">
-<h1>yoakekobo</h1>
-<p>個人で作っているゲームと道具のページです。</p>
-<h2>ほしわり</h2>
-<p>星をわって、かけらを集めるAndroidのゲームです。準備中です。</p>
-<p><a href="/hoshiwari/privacy/">ほしわり プライバシーポリシー</a></p>
-<h2>sakura-backup</h2>
-<p>家のMinecraftサーバーの控えを、暗号にして、持ち主自身のGoogleドライブに送る、個人用の道具です。</p>
-<p><a href="/sakura-backup/">sakura-backup の紹介</a><br><a href="/sakura-backup/privacy/">sakura-backup プライバシーポリシー</a></p>
+<div class="air" aria-hidden="true"><canvas id="stars"></canvas><i id="sun"></i></div>
+<nav class="clock" aria-label="作品"><a href="#film"><time>3:00</time><span>動画</span></a><a href="#sabi"><time>4:00</time><span>サビガミ</span></a><a href="#hoshi"><time>5:00</time><span>ほしわり</span></a><a href="#yoake"><time>6:00</time><span>夜明け</span></a></nav>
+<a class="lang" href="en/" lang="en">English</a>
+<main id="works">
+<section id="film" class="night"><img class="bleed" src="img/tomori.webp" width="1920" height="1080" alt="">
+  <div class="name"><h1>夜明け工房</h1></div>
+  <div class="low"><p class="lead">ゲームと、ゲームのための道具を作る、小さな個人の工房です。</p><p class="tomori"><button data-film="img/tomori.mp4" data-name="トモリ「灯りを数える」"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 0l9 5-9 5z"/></svg><span><b>トモリ「灯りを数える」</b>見習いの灯台守、フクロウのトモリ。町の灯りを数えて歩く、12秒のお話です。</span></button></p><p class="scroll">下へ進むと、夜が明けます</p></div>
+</section>
+<section id="sabi" class="night"><div class="gears" aria-hidden="true"><svg class="gear g1" viewBox="-102 -102 204 204" aria-hidden="true"><path fill-rule="evenodd" d="M99.9 4.9L98.9 14.7L77.6 19.4L75.3 27.0L90.4 42.8L85.8 51.4L64.3 47.7L59.3 53.7L67.2 74.1L59.6 80.3L41.1 68.6L34.2 72.3L33.7 94.2L24.3 97.0L11.7 79.1L3.9 79.9L-4.9 99.9L-14.7 98.9L-19.4 77.6L-27.0 75.3L-42.8 90.4L-51.4 85.8L-47.7 64.3L-53.7 59.3L-74.1 67.2L-80.3 59.6L-68.6 41.1L-72.3 34.2L-94.2 33.7L-97.0 24.3L-79.1 11.7L-79.9 3.9L-99.9 -4.9L-98.9 -14.7L-77.6 -19.4L-75.3 -27.0L-90.4 -42.8L-85.8 -51.4L-64.3 -47.7L-59.3 -53.7L-67.2 -74.1L-59.6 -80.3L-41.1 -68.6L-34.2 -72.3L-33.7 -94.2L-24.3 -97.0L-11.7 -79.1L-3.9 -79.9L4.9 -99.9L14.7 -98.9L19.4 -77.6L27.0 -75.3L42.8 -90.4L51.4 -85.8L47.7 -64.3L53.7 -59.3L74.1 -67.2L80.3 -59.6L68.6 -41.1L72.3 -34.2L94.2 -33.7L97.0 -24.3L79.1 -11.7L79.9 -3.9ZM34 0A34 34 0 1 0 -34 0A34 34 0 1 0 34 0ZM67.0 0.0a13 13 0 1 0 -26 0a13 13 0 1 0 26 0ZM29.7 51.4a13 13 0 1 0 -26 0a13 13 0 1 0 26 0ZM-30.7 31.7a13 13 0 1 0 -26 0a13 13 0 1 0 26 0ZM-30.7 -31.7a13 13 0 1 0 -26 0a13 13 0 1 0 26 0ZM29.7 -51.4a13 13 0 1 0 -26 0a13 13 0 1 0 26 0Z"/></svg><svg class="gear g2" viewBox="-102 -102 204 204" aria-hidden="true"><path fill-rule="evenodd" d="M99.7 7.8L97.2 23.3L73.9 30.6L68.2 41.8L76.0 64.9L64.9 76.0L41.8 68.2L30.6 73.9L23.3 97.2L7.8 99.7L-6.3 79.8L-18.7 77.8L-38.3 92.4L-52.2 85.3L-52.0 60.8L-60.8 52.0L-85.3 52.2L-92.4 38.3L-77.8 18.7L-79.8 6.3L-99.7 -7.8L-97.2 -23.3L-73.9 -30.6L-68.2 -41.8L-76.0 -64.9L-64.9 -76.0L-41.8 -68.2L-30.6 -73.9L-23.3 -97.2L-7.8 -99.7L6.3 -79.8L18.7 -77.8L38.3 -92.4L52.2 -85.3L52.0 -60.8L60.8 -52.0L85.3 -52.2L92.4 -38.3L77.8 -18.7L79.8 -6.3ZM22 0A22 22 0 1 0 -22 0A22 22 0 1 0 22 0ZM69.6 0.0a15.6 15.6 0 1 0 -31.2 0a15.6 15.6 0 1 0 31.2 0ZM32.3 51.4a15.6 15.6 0 1 0 -31.2 0a15.6 15.6 0 1 0 31.2 0ZM-28.1 31.7a15.6 15.6 0 1 0 -31.2 0a15.6 15.6 0 1 0 31.2 0ZM-28.1 -31.7a15.6 15.6 0 1 0 -31.2 0a15.6 15.6 0 1 0 31.2 0ZM32.3 -51.4a15.6 15.6 0 1 0 -31.2 0a15.6 15.6 0 1 0 31.2 0Z"/></svg><svg class="gear g3" viewBox="-102 -102 204 204" aria-hidden="true"><path fill-rule="evenodd" d="M99.8 6.5L98.1 19.5L75.8 25.7L71.7 35.4L83.1 55.6L75.2 65.9L52.7 60.1L44.4 66.5L44.2 89.7L32.1 94.7L15.6 78.5L5.2 79.8L-6.5 99.8L-19.5 98.1L-25.7 75.8L-35.4 71.7L-55.6 83.1L-65.9 75.2L-60.1 52.7L-66.5 44.4L-89.7 44.2L-94.7 32.1L-78.5 15.6L-79.8 5.2L-99.8 -6.5L-98.1 -19.5L-75.8 -25.7L-71.7 -35.4L-83.1 -55.6L-75.2 -65.9L-52.7 -60.1L-44.4 -66.5L-44.2 -89.7L-32.1 -94.7L-15.6 -78.5L-5.2 -79.8L6.5 -99.8L19.5 -98.1L25.7 -75.8L35.4 -71.7L55.6 -83.1L65.9 -75.2L60.1 -52.7L66.5 -44.4L89.7 -44.2L94.7 -32.1L78.5 -15.6L79.8 -5.2ZM28.000000000000004 0A28.000000000000004 28.000000000000004 0 1 0 -28.000000000000004 0A28.000000000000004 28.000000000000004 0 1 0 28.000000000000004 0ZM67.0 0.0a13 13 0 1 0 -26 0a13 13 0 1 0 26 0ZM29.7 51.4a13 13 0 1 0 -26 0a13 13 0 1 0 26 0ZM-30.7 31.7a13 13 0 1 0 -26 0a13 13 0 1 0 26 0ZM-30.7 -31.7a13 13 0 1 0 -26 0a13 13 0 1 0 26 0ZM29.7 -51.4a13 13 0 1 0 -26 0a13 13 0 1 0 26 0Z"/></svg></div>
+  <div class="say"><h2>サビガミ</h2><p class="kind">ボクセルの狩りのゲーム<span class="tag">制作中</span></p><p class="line">機械の廃都で、錆びた神を狩る。</p><p>動かなくなった機械の街と、そこに残った大きな神。4つの世界を作っているところです。</p><p class="need">絵は準備中です</p></div>
+</section>
+<section id="hoshi"><img class="bleed" src="img/hoshi.webp" width="1920" height="1140" alt="">
+  <div class="say"><h2>ほしわり</h2><p class="kind">星を割って、村を育てるゲーム<span class="tag">ブラウザで遊べます</span></p><p class="line">落ちてきた星をたたくと、中で何かが眠っている。</p><p>たたいた所が、本当にけずれていく星。起こした生きものは村に住みついて、ページを閉じている間も星を割ってくれます。</p><a class="go" data-play href="play/hoshiwari/"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 0l9 5-9 5z"/></svg>いますぐ遊ぶ</a><p class="need">登録も、広告も、買いものもありません。</p></div>
+</section>
+<section id="yoake"><div class="scene" aria-hidden="true"><img class="wide" src="img/asa-back.webp" alt=""><img class="land" src="img/asa-land.webp" alt=""><img class="wide" src="img/asa-front.webp" alt=""></div>
+  <h2>夜明け</h2><p class="kind">Minecraft Java版のランチャー<span class="tag">配布中</span></p>
+</section>
+<section id="more"><div class="say"><p class="line">影と遠くの景色が、最初から入っています。</p><p>exeを1つ開いて、自分のアカウントでサインインするだけ。光と景色のきれいな世界へ出かけられます。</p><a class="go" href="https://github.com/yoakekobo/yoake-releases">配布ページを見る</a><p class="need">Windows 10か11と、自分のMinecraft Java版が必要です。</p></div>
+  <figure><img src="img/launcher.webp" width="1200" height="740" alt="夜明けの最初の画面"></figure>
+  <dl class="points"><div><dt>光</dt><dd>影、水面、幻想的な空。対応するグラフィックスなら、光の道すじを計算するレイトレーシングも選べます(試作)。</dd></div><div><dt>遠景</dt><dd>遠くの山や海まで、ひとつづきに見えます。</dd></div><div><dt>コントローラー</dt><dd>ソファに座ったまま、起動から設定まで動かせます。</dd></div><div><dt>自動更新</dt><dd>新しい版が出たら、開いたときに自分で入れかわります。</dd></div></dl>
+  <p class="next"><time>7:00</time><span><b>アストラル開拓団 紹介動画</b>空の島の町の紹介動画を、これから作ります。</span></p>
+</section>
 </main>
-
-<hr>
-
-<main id="en" lang="en">
-<h1>yoakekobo</h1>
-<p>Games and tools made by one person.</p>
-<h2>Hoshiwari</h2>
-<p>An Android game about breaking stars and collecting their shards. In preparation.</p>
-<p><a href="/hoshiwari/privacy/#en">Hoshiwari Privacy Policy</a></p>
-<h2>sakura-backup</h2>
-<p>A personal tool that encrypts backups of a home Minecraft server and sends them to the owner's own Google Drive.</p>
-<p><a href="/sakura-backup/#en">About sakura-backup</a><br><a href="/sakura-backup/privacy/#en">sakura-backup Privacy Policy</a></p>
-</main>
+<footer><div class="links"><p><b>連絡先</b><a href="mailto:yoakekobo.games@gmail.com">yoakekobo.games@gmail.com</a></p><p><b>プライバシー</b><a href="https://yoakekobo.github.io/hoshiwari/privacy/">ほしわり プライバシーポリシー</a><a href="https://yoakekobo.github.io/sakura-backup/">sakura-backup(自分用の控えの道具)</a></p></div><div class="legal"><p>夜明けは、Minecraftの公式製品ではありません。MojangとMicrosoftの承認を受けておらず、関係もありません。</p><p>字体: しっぽり明朝、Zen 角ゴシック New、DotGothic16 (SIL Open Font License)</p><p>© 2026 夜明け工房</p></div></footer>
+<dialog id="game" aria-label="ほしわり"><header><b>ほしわり</b><button>閉じる</button></header><iframe title="ほしわり" src="about:blank"></iframe></dialog>
+<script src="common.js"></script><script src="look.js"></script>
 </body>
 </html>

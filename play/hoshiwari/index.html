@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>ほしわり</title>
+<meta name="description" content="落ちてきた星をたたいて割り、眠る生きものを起こして村を育てるゲーム。夜明け工房">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2a1630">
+<link rel="stylesheet" href="font.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" class="solo">
+  <canvas id="gl" aria-label="星をたたく場所"></canvas>
+  <div id="floats" aria-hidden="true"></div>
+  <header id="hud">
+    <div id="shard"><i class="px" data-s="shard"></i><b id="num">0</b></div>
+    <div id="pills"><span id="pTap">タップ <b></b></span><span id="pSec" hidden>毎秒 <b></b></span><span id="pVal" hidden>かけら <b></b></span><span id="pFev" hidden></span></div>
+    <div id="tick" hidden></div>
+  </header>
+  <div id="star"><div id="who"><i></i></div><div id="sbox"><p id="goal" role="status"></p><div id="bar"><i></i><b></b></div></div></div>
+  <div id="combo" aria-hidden="true"><b></b><span>れんぞく</span></div>
+  <div id="tools"><button id="bSnd" title="音"><i class="px" data-s="snd"></i></button><button id="bSet" title="設定"><i class="px" data-s="gear"></i></button></div>
+  <button id="rdy" hidden><i></i></button>
+  <i id="hand" class="px" data-s="hand" hidden></i>
+  <button id="met" aria-label="流れ星をつかまえる" hidden></button>
+  <div id="news" hidden><i></i><p class="t"></p><p class="d"></p><p class="e"></p></div>
+  <section id="panel" aria-label="強くする">
+    <nav id="tabs"><button data-t="main" class="on">強化<b></b></button><button data-t="wish" hidden>ねがい<b></b></button><button data-t="sky" hidden>夜空<b></b></button><button id="bAuto" role="switch" aria-checked="false" hidden title="安い買いものを、まかせる"><span>自動</span><i></i></button></nav>
+    <div id="opts">
+    <div id="autoOpt" hidden><span>安い物だけ</span><label><input type="checkbox" id="aKid"><i></i>仲間</label><label><input type="checkbox" id="aTool"><i></i>道具</label></div>
+    <div id="amt" hidden><span>まとめ買い</span><button data-m="1">1つ</button><button data-m="10">つぎの10まで</button><button data-m="max">買えるだけ</button></div>
+    </div>
+    <div id="list"></div>
+    <div id="wish" hidden></div>
+    <div id="sky" hidden></div>
+  </section>
+  <div id="modal" hidden></div>
+  <p id="nogl" hidden></p>
+</main>
+<script src="gfx.js"></script><script src="star.js"></script><script src="models.js"></script><script src="core.js"></script><script src="text.js"></script><script src="world.js"></script><script src="audio.js"></script><script src="store.js"></script><script src="ui.js"></script><script src="main.js"></script>
+</body>
+</html>
